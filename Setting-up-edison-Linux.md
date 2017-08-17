@@ -19,6 +19,21 @@ __autoconnect__:
 2. Then do: cp /etc/wpa_supplicant/ifupdown.sh ./ifupdown
 3. Finally: sudo reboot That's all. Test this by turning off/on your AP; you should see that your Raspberry Pi properly reconnects.
 
+# setting-up
+```sh
+apt-get install sudo
+```
+
+[changed]() hostname to `edison'
+
+## conda
+installed miniconda.
+created dronekit env.
+
+## dronekit
+installed mavproxy and dronekit
+
+
 
 
 
